@@ -1,0 +1,44 @@
+body{
+    /* background-color: black; */
+    background-image: url(wild-animals-group-giraffe-elephant-zebra-above-white-clouds-gray-sky-camel-buffalo-78412855.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+nav{
+    background-image: url(wild-animals-group-giraffe-elephant-zebra-above-white-clouds-gray-sky-camel-buffalo-78412855.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:100%;
+    display: flex;
+    position: fixed;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.logo{
+    width: 50px;
+}
+
+nav ul{
+    list-style: none;
+    width:100%;
+    text-align: right;
+    padding-right: 60px;
+}
+
+nav p{
+    color: white;
+    padding-left: 10px;
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 10px 20px;
+
+}
+
+nav ul li a{
+    color: white;
+}
