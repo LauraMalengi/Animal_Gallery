@@ -1,37 +1,48 @@
-body{
-    /* background-color: black; */
-    background-image: url(wild-animals-group-giraffe-elephant-zebra-above-white-clouds-gray-sky-camel-buffalo-78412855.webp);
-    background-repeat: no-repeat;
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-image:url(leopard-resting-on-rock-with-reflection-in-water-photo.jpg);
     background-size: cover;
+    background-position: center;
 }
 
 nav{
-    background-image: url(wild-animals-group-giraffe-elephant-zebra-above-white-clouds-gray-sky-camel-buffalo-78412855.webp);
-    background-repeat: no-repeat;
-    background-size: cover;
     width:100%;
     display: flex;
     position: fixed;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 0;
+    padding: 10px 40px;
+    background: rgba(0,0,0,0.5);
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: gold;
 }
 
 .logo{
     width: 50px;
+    cursor: pointer;
 }
 
-nav ul{
+ nav ul{
     list-style: none;
-    width:100%;
     text-align: right;
     padding-right: 60px;
 }
 
-nav p{
-    color: white;
-    padding-left: 10px;
-}
 
 nav ul li{
     display: inline-block;
@@ -41,4 +52,33 @@ nav ul li{
 
 nav ul li a{
     color: white;
+}
+
+.content{
+    color: white;
+    position: absolute;
+    top: 40%;
+    left: 8%;
+}
+
+.content h1{
+    font-size: 60px;
+}
+
+.content p{
+    margin-top: 10px;
+    line-height: 25px;
+}
+
+.par{
+    color: aqua;
+    font-size: 30px;
+}
+
+.btn{
+    width: 120px;
+    height: 30px;
+    border-radius: 20px;
+
+
 }
