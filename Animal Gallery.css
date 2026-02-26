@@ -71,7 +71,7 @@ nav ul li a{
 .gallery{
     column-count: 4;      
     column-gap: 15px;     
-    padding: 20px;
+    padding: 20px;  
 }
 
 .gallery img{
